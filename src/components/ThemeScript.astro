@@ -1,0 +1,54 @@
+<script is:inline>
+	(() => {
+		const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+		const normalize = (value) => {
+			if (value === "light" || value === "light-mode") return "light";
+			if (value === "dark" || value === "dark-mode") return "dark";
+			return "system";
+		};
+		let preference = "system";
+
+		try {
+			preference = normalize(window.localStorage.getItem("theme"));
+		} catch {
+			// Theme switching still works when browser storage is unavailable.
+		}
+
+		const applyTheme = () => {
+			const theme =
+				preference === "system"
+					? systemTheme.matches ? "dark" : "light"
+					: preference;
+			document.documentElement.dataset.theme = theme;
+			document.documentElement.style.colorScheme = theme;
+			const select = document.getElementById("theme-preference");
+			if (select) select.value = preference;
+		};
+
+		applyTheme();
+		document.addEventListener("DOMContentLoaded", applyTheme);
+		document.addEventListener("astro:page-load", applyTheme);
+		document.addEventListener("astro:after-swap", applyTheme);
+
+		document.addEventListener("change", (event) => {
+			if (event.target?.id !== "theme-preference") return;
+			preference = normalize(event.target.value);
+			applyTheme();
+			try {
+				window.localStorage.setItem("theme", preference);
+			} catch {
+				// Keep the selected preference for this page without persistence.
+			}
+		});
+
+		systemTheme.addEventListener("change", () => {
+			if (preference === "system") applyTheme();
+		});
+		window.addEventListener("storage", (event) => {
+			if (event.key === "theme" || event.key === null) {
+				preference = normalize(event.newValue);
+				applyTheme();
+			}
+		});
+	})();
+</script>

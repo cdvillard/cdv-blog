@@ -5,7 +5,7 @@ import MarkdownIt from 'markdown-it';
 
 const parser = new MarkdownIt();
 
-export const GET = async (context) => {
+export const GET = async () => {
   const posts = await getCollection('posts');
 
   const publishedPosts = Object.values(posts).sort(
@@ -23,12 +23,11 @@ export const GET = async (context) => {
       title: post.data.title,
       pubDate: post.data.pubDate,
       description: post.data.description,
-      link: `/blog/${post.slug}/`,
+      link: `/blog/${post.id}/`,
       content: sanitizeHtml(parser.render(post.body)),
-      customData: `<language>en-us</language>`,
-      customData: `
-        <updated>${post.data.updatedDate ? post.data.updatedDate : ""}
-      `
+      customData: `<language>en-us</language>${
+        post.data.updatedDate ? `<updated>${post.data.updatedDate.toISOString()}</updated>` : ""
+      }`
     })),
   })
 };

@@ -5,19 +5,16 @@ import BlogPost from '../../layouts/BlogPost.astro';
 export async function getStaticPaths() {
   const blogEntries = await getCollection('posts');
 
-  return await Promise.all(blogEntries
+  return blogEntries
     .filter(entry => !entry.data.draft && !entry.data.rssOnly)
-    .map(async (entry) => {
-      const { Content } = await render(entry);
-
-      return {
-        params: { slug: entry.id },
-        props: { entry, Content },
-      };
+    .map((entry) => ({
+      params: { slug: entry.id },
+      props: { entry },
     }));
 }
 
-const { entry, Content } = Astro.props;
+const { entry } = Astro.props;
+const { Content } = await render(entry);
 ---
 <BlogPost
   content={entry.data}

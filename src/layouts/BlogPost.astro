@@ -1,21 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import Post from '../components/BlogPost.astro';
+import type { CollectionEntry } from 'astro:content';
 
-interface BlogContent {
-	description: string;
-	featuredImage: string;
-	featuredImageAlt: string;
-	title: string;
-	pubDate: string;
-	updatedDate?: string;
-	rssOnly?: boolean;
-	draft?: boolean;
-	atDid?: string;
-}
 export interface Props {
 	url: string;
-	content: BlogContent
+	content: CollectionEntry<'posts'>['data'];
 }
 
 const {
