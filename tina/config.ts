@@ -119,6 +119,13 @@ export default defineConfig({
             label: "Draft"
           },
           {
+            type: "string",
+            name: "atDid",
+            ui: {
+              component: "hidden",
+            }
+          },
+          {
             type: "rich-text",
             name: "body",
             label: "Body",

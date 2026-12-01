@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=22.12.0"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "tinacms dev -c 'astro dev'",
@@ -12,33 +12,34 @@
     "preview": "astro preview"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
-    "@astrojs/mdx": "^6.0.3",
-    "@astrojs/preact": "^5.1.5",
-    "@astrojs/sitemap": "^3.7.3",
-    "@tinacms/cli": "^2.5.1",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "@tinacms/cli": "^4.0.5",
     "@types/node": "^20.19.43",
-    "astro": "^6.4.8",
+    "astro": "^7.4.14",
     "autoprefixer": "^10.4.19",
-    "prettier": "^2.8.8",
+    "prettier": "^3.8.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "sass": "^1.77.4",
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@astrojs/node": "^10.1.4",
-    "@astrojs/rss": "^4.0.18",
+    "@astrojs/node": "^11.1.15",
+    "@astrojs/rss": "^4.0.20",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify-json/simple-icons": "^1.2.21",
-    "@tinacms/astro": "^0.5.0",
+    "@tinacms/astro": "^0.8.0",
     "astro-icon": "^1.1.5",
     "dayjs": "^1.11.11",
     "markdown-it": "^13.0.2",
     "open-props": "^1.7.4",
     "preact": "^10.22.0",
     "sanitize-html": "^2.13.0",
-    "tinacms": "^3.9.3"
+    "tinacms": "^3.15.2"
   },
   "packageManager": "pnpm@9.7.1+sha512.faf344af2d6ca65c4c5c8c2224ea77a81a5e8859cbc4e06b1511ddce2f0151512431dd19e6aff31f2c6a8f5f2aced9bd2273e1fed7dd4de1868984059d2c4247"
 }

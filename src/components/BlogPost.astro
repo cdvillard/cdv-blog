@@ -6,10 +6,10 @@ export interface Props {
 	title: string;
 	author: string;
 	authorLink: string;
-	publishDate: string;
-	updatedDate: string;
-	featuredImage: string;
-	featuredImageAlt: string;
+	publishDate: Date;
+	updatedDate?: Date;
+	featuredImage?: string;
+	featuredImageAlt?: string;
 }
 
 const { title, publishDate, updatedDate, featuredImage, featuredImageAlt, author, authorLink } = Astro.props;
@@ -27,7 +27,6 @@ const { title, publishDate, updatedDate, featuredImage, featuredImageAlt, author
 							? <span>Posted <DateTime date={publishDate} />, updated on <DateTime date={updatedDate} /></span>
 							: <span>Posted <DateTime date={publishDate} /></span>
 					}
-					</span>
 				</p>
 				<Author name={author} href={authorLink} />
 			</header>
@@ -66,7 +65,6 @@ const { title, publishDate, updatedDate, featuredImage, featuredImageAlt, author
 
 	.caption {
 		font-size: .85rem;
-		text-decoration: ;
 	}
 
 	@media (max-width: 50em) {

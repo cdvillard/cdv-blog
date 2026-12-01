@@ -1,7 +1,8 @@
 ---
 import DateTime from './DateTime.astro';
+import type { CollectionEntry } from 'astro:content';
 export interface Props {
-	post: any;
+	post: CollectionEntry<'posts'>;
 }
 
 const { post } = Astro.props;

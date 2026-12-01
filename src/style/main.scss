@@ -65,23 +65,6 @@
   --dot-size: 1.5px;
   --dot-space: .5in;
 
-  @media (prefers-color-scheme: dark) {
-    --text: var(--gray-1);
-    --text-strong: var(--gray-1);
-    --background: var(--gray-9);
-    --background-2: var(--c-gray-400);
-    --link:var(--gray-1);
-    --link-decoration: var(--c-light-green);
-  }
-
-  // html.dark-mode {
-  //   --text: var(--gray-1);
-  //   --text-strong: var(--gray-1);
-  //   --background: var(--gray-9);
-  //   --background-2: var(--c-gray-400);
-  //   --link:var(--gray-1);
-  //   --link-decoration: var(--c-light-green);
-  // }
 }
 
 $text: var(--text);

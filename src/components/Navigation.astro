@@ -20,45 +20,14 @@ const { arePostsPublished } = Astro.props;
 					>Resume</a
 				>
 			</nav>
-			<div class="dark-mode">
-				<label for="darkMode">Dark? </label>
-				<input id="darkMode" class="navbar-item" type="checkbox" />
+			<div class="theme-picker">
+				<label for="theme-preference" class="sr-only">Theme</label>
+				<select id="theme-preference" name="theme">
+					<option value="light">Light</option>
+					<option value="dark">Dark</option>
+					<option value="system" selected>System</option>
+				</select>
 			</div>
 		</div>
 	</div>
 </header>
-
-<script is:inline>
-	const toggle = document.getElementById("darkMode");
-
-	const theme = (() => {
-		const localStorageTheme = localStorage?.getItem("theme") ?? "";
-		if (["dark-mode", "light-mode"].includes(localStorageTheme)) {
-			return localStorageTheme;
-		}
-		if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-			return "dark-mode";
-		}
-		return "light-mode";
-	})();
-
-	if (theme === "light-mode") {
-		document.documentElement.classList.remove("dark-mode");
-		toggle.checked = false;
-	} else {
-		document.documentElement.classList.add("dark-mode");
-		toggle.checked = true;
-	}
-
-	window.localStorage.setItem("theme", theme);
-
-	const handleToggleClick = () => {
-		const element = document.documentElement;
-		element.classList.toggle("dark-mode");
-
-		const isDark = element.classList.contains("dark-mode");
-		localStorage.setItem("theme", isDark ? "dark-mode" : "light-mode");
-	};
-
-	toggle?.addEventListener("change", handleToggleClick);
-</script>
