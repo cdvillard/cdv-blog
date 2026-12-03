@@ -1,8 +1,8 @@
 ---
 title: What I've tried this year
 pubDate: 2026-12-03T07:16:15.554Z
-updatedDate: 2026-12-03T07:16:37.635Z
-description: Since we're trying Blogvent...
+updatedDate: 2026-12-03T07:20:03.032Z
+description: Since we're trying Blogvent
 ---
 
 Day 2 of Blogvent is upon us, where I try and write a series of posts every day through December. I'm late in getting this post out because I didn't plan out any particular topics, but since we're trying Blogvent for the first time this year, I guess I'll talk about other things I've been trying to get more into this past year as well.
