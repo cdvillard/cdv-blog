@@ -1,7 +1,8 @@
 ---
 title: What I've tried this year
 pubDate: 2026-12-03T07:16:15.554Z
-description: Not everything new is a winner.
+updatedDate: 2026-12-03T07:16:37.635Z
+description: Since we're trying Blogvent...
 ---
 
 Day 2 of Blogvent is upon us, where I try and write a series of posts every day through December. I'm late in getting this post out because I didn't plan out any particular topics, but since we're trying Blogvent for the first time this year, I guess I'll talk about other things I've been trying to get more into this past year as well.
@@ -14,7 +15,7 @@ Ribbing aside, I agree that modern AI has potential to do a lot of good work, bu
 
 ## Working out regularly
 
-Earlier this year, I learned my lumbar spine isn't in great shape. That's what years of working a desk job will do to you if you don't take care of yourself. I can't reverse it, but I can make sure it doesn't get worse, so I've been trying to get to the gym more regularly. 
+Earlier this year, I learned my lumbar spine isn't in great shape. That's what years of working a desk job will do to you if you don't take care of yourself. I can't reverse it, but I can make sure it doesn't get worse, so I've been trying to get to the gym more regularly.
 
 So far, the habit is three days-ish a week. I try to work out in push, pull, and legs splits, and the exercises are ultimately whatever seems like fun in the moment. It's not going to get me into athletic shape, and I don't really have a goal to. As long as I'm more mobile and able to pick up my kids by my next birthday, I'll call it a success.
 
