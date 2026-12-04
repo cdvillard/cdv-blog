@@ -1,8 +1,8 @@
 ---
 title: Start small
 pubDate: 2026-12-04T03:44:12.618Z
-updatedDate: 2026-12-04T05:41:41.887Z
-description: Working towards big ambitions don't need to start big.
+updatedDate: 2026-12-04T05:43:07.078Z
+description: Working towards big ambitions doesn't need to start big.
 draft: false
 ---
 
