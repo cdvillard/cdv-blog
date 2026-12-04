@@ -1,7 +1,7 @@
 ---
 title: Start small
 pubDate: 2026-12-04T03:44:12.618Z
-updatedDate: 2026-12-04T05:49:45.239Z
+updatedDate: 2026-12-04T05:51:06.545Z
 description: The work toward big ambitions doesn't need to start big.
 draft: false
 ---
@@ -24,7 +24,7 @@ This one is probably a bit cheesy, but as someone who enjoys good coffee, good f
 
 Growing up around Little Havana in Miami, I'd see people talking about anything around the quick-service windows at local bakeries and cafes. Back in the day, there used to be an open public courtyard on Calle Ocho where people in guyaberas would constantly slam dominos on tables. Elsewhere, people found their third places in libraries or barbershops.
 
-There's something about a good third place that centers people, invites in community, and gives them space to organize**[.](https://www.youtube.com/watch?v=fW7dWW_knGE)**
+There's something about a good third place that centers people, invites in community, and gives them space to organize[.](https://www.youtube.com/watch?v=fW7dWW_knGE)
 
 <h2 style="font-size: var(--fs-h4);font-weight: 700;">Digital Product or Service Business</h2>
 
