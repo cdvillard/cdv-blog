@@ -1,13 +1,14 @@
 ---
 title: A shorter letter
 pubDate: 2026-12-05T03:38:20.145Z
+updatedDate: 2026-12-05T03:40:35.735Z
 description: Verbosity is tantamount to a lot of words.
 draft: false
 ---
 
 It's Blogvent Day 4! We're batting a thousand so far, on the way to one post every day this December!
 
-Alas, I must confess, I struggled a bit with the first few posts so far. Not out of difficulty or disinterest, but because I'm out of practice. I hadn't written anything personal or substantial since April, and even then, it took me until June to post my React Miami recap.
+Alas, I must confess, I struggled a bit with the first few posts so far. Not out of difficulty or disinterest, but because I'm out of practice. I hadn't written anything personal or substantial [since April](https://charlesvillard.co/blog/giving-blogvent-a-try/). Even then, it took me until June to post my React Miami recap.
 
 The other reason why is a fear of not writing “the short letter.” When I communicate, my thoughts tend to happen *in momento*, and that can easily lead me on a tangent. My train of thought hits a switch in the tracks, and I often end up at the wrong station. But for the uninitiated - and getting back to the point - what is this “short letter” I'm referring to?
 
