@@ -1,7 +1,7 @@
 ---
 title: A shorter letter
 pubDate: 2026-12-05T03:38:20.145Z
-updatedDate: 2026-12-05T03:40:35.735Z
+updatedDate: 2026-12-05T03:41:48.182Z
 description: Verbosity is tantamount to a lot of words.
 draft: false
 ---
