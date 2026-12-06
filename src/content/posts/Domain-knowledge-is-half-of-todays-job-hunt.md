@@ -1,7 +1,9 @@
 ---
 title: Domain knowledge is half of today's job hunt
 pubDate: 2026-12-06T05:28:11.782Z
+updatedDate: 2026-12-06T05:29:52.293Z
 description: 'It''s something I think goes overlooked in favor of the tools, harnesses, models, languages, frameworks, and hype.'
+draft: false
 ---
 
 It's day 5 of Blogvent, and we're done with the first week of posting everyday this December!
