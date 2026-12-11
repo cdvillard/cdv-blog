@@ -1,7 +1,7 @@
 ---
-title: Still betting on web technologies
+title: Still betting on frontend for the web
 pubDate: 2026-12-11T07:13:17.576Z
-updatedDate: 2026-12-11T07:16:38.909Z
+updatedDate: 2026-12-11T07:17:15.105Z
 description: 'A rabbit hole led me to an interesting new paradigm, but I''m still betting on the old ways.'
 draft: false
 ---
