@@ -1,9 +1,9 @@
 ---
 title: Sleep is important
 pubDate: 2026-12-12T13:19:50.319Z
-updatedDate: 2026-12-12T23:50:05.632Z
+updatedDate: 2026-12-12T23:50:14.706Z
 description: 'Posts can be short. My sleep, not so much.'
-draft: true
+draft: false
 ---
 
 It's day 12 of Blogvent, where I'm posting once a day in December. And I'm keeping this one short, sweet, and honest.
