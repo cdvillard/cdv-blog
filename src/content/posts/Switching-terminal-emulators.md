@@ -1,12 +1,12 @@
 ---
 title: Switching terminal emulators
 pubDate: 2026-12-15T06:13:05.698Z
-updatedDate: 2026-12-15T06:13:18.554Z
+updatedDate: 2026-12-15T06:14:17.884Z
 description: 'Sometimes, I just want a blank window and a cursor.'
 draft: false
 ---
 
-It's Day 15 of Blogvent! We're halfway through a post a day for December.
+It's Day 14 of Blogvent, where I'm sharing a post a day for December.
 
 The earliest experience I can remember of working on web development in a terminal was when I tried out a task-runner called [Grunt](https://gruntjs.com/), one of the early build tools that proceeded the likes of Webpack, Turbo, and Vite.
 
