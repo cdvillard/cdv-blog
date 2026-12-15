@@ -1,7 +1,7 @@
 ---
 title: Switching terminal emulators
 pubDate: 2026-12-15T06:13:05.698Z
-updatedDate: 2026-12-15T06:14:17.884Z
+updatedDate: 2026-12-15T13:51:18.664Z
 description: 'Sometimes, I just want a blank window and a cursor.'
 draft: false
 ---
@@ -24,7 +24,7 @@ Which is why I'm reticent to keep using some of these tools.
 
 As much as I enjoyed Warp, it's… changed. What was once supposed to be an innovation on the command-line terminal has taken on a new identity as a tool for building AI software factories across organizations. I don't blame them for this pivot, but it's now centered around an account-based experience that's given me less control over a work surface that I need to rely on.
 
-Some alternatives have popped up on my radar recently. A few of the more promising ones include [Ghostty](https://ghostty.org/), [wezterm](https://wezterm.org/index.html), and [kitty](https://sw.kovidgoyal.net/kitty/). The creator of Ghosty actually even made another terminal called [Rex](https://www.superlogical.com/rex). It's interesting in concept, but again, it's yet another surface that deeply integrates with AI agents.
+Some alternatives have popped up on my radar recently. A few of the more promising ones include [Ghostty](https://ghostty.org/), [wezterm](https://wezterm.org/index.html), and [kitty](https://sw.kovidgoyal.net/kitty/). The creator of Ghostty actually even made another terminal called [Rex](https://www.superlogical.com/rex). It's interesting in concept, but again, it's yet another surface that deeply integrates with AI agents.
 
 Nothing against the use of AI tools, by any means. Heck, I even use some! I simply want at least one digital working surface that I have control over. Perhaps even one that will let me opt into AI on my own terms, without it being the core feature sold to me with each update.
 
