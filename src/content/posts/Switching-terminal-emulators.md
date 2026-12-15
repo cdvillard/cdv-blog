@@ -1,15 +1,16 @@
 ---
 title: Switching terminal emulators
 pubDate: 2026-12-15T06:13:05.698Z
+updatedDate: 2026-12-15T06:13:18.554Z
 description: 'Sometimes, I just want a blank window and a cursor.'
-draft: true
+draft: false
 ---
 
 It's Day 15 of Blogvent! We're halfway through a post a day for December.
 
 The earliest experience I can remember of working on web development in a terminal was when I tried out a task-runner called [Grunt](https://gruntjs.com/), one of the early build tools that proceeded the likes of Webpack, Turbo, and Vite.
 
-It felt so drastically different and uncomfortable at first, going from visual UI to just text, sometimes not even receiving any feedback that a task was complete. With only a `$` at the beginning of each line for company, I would constantly spam `pwd` to make sure my `cd` commands into other folders actually worked. 
+It felt so drastically different and uncomfortable at first, going from visual UI to just text, sometimes not even receiving any feedback that a task was complete. With only a `$` at the beginning of each line for company, I would constantly spam `pwd` to make sure my `cd` commands into other folders actually worked.
 
 Eventually, I learned about [oh-my-zsh through Wes Bos](https://wesbos.com/command-line-video-tutorials), and basically cribbed his custom theme almost line for line. It presented exactly the kind of information I wanted to be able to see immediately after writing any command in the terminal. I knew where I was in the system, got immediate feedback on whether or not something worked, and could see what branch I was in. It was everything I could ask for.
 
@@ -27,4 +28,4 @@ Some alternatives have popped up on my radar recently. A few of the more promisi
 
 Nothing against the use of AI tools, by any means. Heck, I even use some! I simply want at least one digital working surface that I have control over. Perhaps even one that will let me opt into AI on my own terms, without it being the core feature sold to me with each update.
 
-I'm still in the early stages of exploring these options, with the goal of settling on one by next year that gives me as much control as possible without flaunting AI capabilities at me whenever I want to change a directory. 
+I'm still in the early stages of exploring these options, with the goal of settling on one by next year that gives me as much control as possible without flaunting AI capabilities at me whenever I want to change a directory.
