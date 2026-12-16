@@ -1,6 +1,7 @@
 ---
 title: The hobbies backlog
 pubDate: 2026-12-16T06:16:36.416Z
+updatedDate: 2026-12-16T06:19:26.430Z
 description: What I'd like to be doing when I'm not coding
 draft: true
 ---
@@ -13,25 +14,48 @@ They are many, they are expensive, and I have a backlog of them.
 
 So tonight, I thought I'd enumerate a few I wish I could enjoy more of or do more often.
 
-<li>
-  <p>
-    Animation <br/>
-    I watched tons of cartoons growing up, and found a real appreciation for animation as an art form. I enjoy and appreciate artists' different styles and takes on motion and storytelling, how they use or ignore the 12 principles of animation, and even the more technical aspects like decisions behind aspect ratio and frame rates. YouTube has made it easy to find and follow amazing independent creators directly! Some I've been following in this space include [Noodle](https://www.youtube.com/@noodlefunny), [Doodletmego](https://www.youtube.com/@ashipwright), [DeepBlueInk](https://www.youtube.com/@DeepBlueInk), and recently [Tezeze.](https://www.youtube.com/@tezeze)
-  </p>
-</li>
-<li>
-  <p>
-    Web comics <br/>
-    Around the same time, I started also finding tons of indie comic artists online. Similar to animation, I grew fond of how comic artists would break the frame and work outside the page. Especially when artists would break the mold and take advantage of the web as a medium like in [Saint for Rent's early pages](https://www.saintforrent.com/comic/1-17). I still follow a bunch of comics religiously today like [Gunnerkrigg Court,](https://www.gunnerkrigg.com/) [How to Be a Werewolf,](https://www.howtobeawerewolf.com/) [Johnny Wander](https://johnnywander.com/), and [Ten Earth Shattering Blows](https://tenearthshatteringblows.com/).
-  </p>
-</li>
-* Drawing
-* Maybe not a surprise, but I enjoy doodling and sketching a bunch! Maybe it's all the fiddly bits of kit I get to invest in and use, but I do enjoy being able to sit down for some time and just sketch out an idea on paper with physical implements. Whether it was drafting class in middle school, drawing satire for editorial cartoons in the college newspaper, or sketching out a layout idea for a website, I've loved just picking up a pencil and creating something.
-* Gunpla, also known as Gundam Model Kits
-* Because what anime fan doesn't have some models or figures somewhere in their home? In my case, I prefer **Gun**dam **pla**stic model kits, also known by its portmanteau, Gunpla. These are basically models you can put together in the same spirit as car or airplane models, but specifically of the mechanized mobile suits featured in the Gundam anime franchise. There are models for other anime series as well, but Mobile Suit Gundam Wing was one of my favorites. So much so that I endeavored to collect and finish models of the five lead characters' Gundams. It was a goal I had to put down, but then picked back up earlier this year when I found Michael's still sells the kits!
-* Cooking
-* Not my nerdiest hobby, but by far my most accessible one with two kids to feed, and one I love nerding out about! I'm always looking for recipes to try making for dinner, especially cultural dishes that my family and I haven't experienced before. It can be tricky with my kids being particularly picky eaters, but I enjoy trying new dishes and exposing them to new flavors and cultures through cuisine!
-* Tabletop roleplaying games
-* I picked up TTRPGs as a hobby more recently compared to others. Around the time everyone began isolating during the pandemic, I started watching [Critical Role](https://www.youtube.com/c/criticalrole) and listening to [The Adventure Zone](https://www.themcelroy.family/podcasts/theadventurezone/) to help with the stress at the time. One day, my friend asked if I'd like to participate in a game over Zoom. I'd played once or twice before, and with nowhere else to go, I was glad to have something social to do. The creativity and challenge of playing a character in another world immediately became something I looked forward to every week!
-* Reading
-* The reason I have yet to sign up for a Goodreads or [Collective](https://collectivesocial.app/) account is because I don't need a reminder of all the books I have yet to finish. The stack is tall enough, thanks. I used to be able to finish books in weeks. Now, I'm glad to find the time for a chapter. It's something I want to improve on, when I find all the free time and spoons to do it. I'll get there.
+<ul>
+  <li>
+    <p>
+      Animation <br/>
+      I watched tons of cartoons growing up, and found a real appreciation for animation as an art form. I enjoy and appreciate artists' different styles and takes on motion and storytelling, how they use or ignore the 12 principles of animation, and even the more technical aspects like decisions behind aspect ratio and frame rates. YouTube has made it easy to find and follow amazing independent creators directly! Some I've been following in this space include [Noodle](https://www.youtube.com/@noodlefunny), [Doodletmego](https://www.youtube.com/@ashipwright), [DeepBlueInk](https://www.youtube.com/@DeepBlueInk), and recently [Tezeze.](https://www.youtube.com/@tezeze)
+    </p>
+  </li>
+  <li>
+    <p>
+      Web comics <br/>
+      Around the same time, I started also finding tons of indie comic artists online. Similar to animation, I grew fond of how comic artists would break the frame and work outside the page. Especially when artists would break the mold and take advantage of the web as a medium like in [Saint for Rent's early pages](https://www.saintforrent.com/comic/1-17). I still follow a bunch of comics religiously today like [Gunnerkrigg Court,](https://www.gunnerkrigg.com/) [How to Be a Werewolf,](https://www.howtobeawerewolf.com/) [Johnny Wander](https://johnnywander.com/), and [Ten Earth Shattering Blows](https://tenearthshatteringblows.com/).
+    </p>
+  </li>
+  <li>
+    <p>
+      Drawing<br/>
+      Maybe not a surprise, but I enjoy doodling and sketching a bunch! Maybe it's all the fiddly bits of kit I get to invest in and use, but I do enjoy being able to sit down for some time and just sketch out an idea on paper with physical implements. Whether it was drafting class in middle school, drawing satire for editorial cartoons in the college newspaper, or sketching out a layout idea for a website, I've loved just picking up a pencil and creating something.
+    </p>
+  </li>
+  <li>
+    <p>
+      Gundam model kits<br/>
+      Because what anime fan doesn't have some models or figures somewhere in their home? In my case, I prefer **Gun**dam **pla**stic model kits, also known by its portmanteau, Gunpla. These are basically models you can put together in the same spirit as car or airplane models, but specifically of the mechanized mobile suits featured in the Gundam anime franchise. There are models for other anime series as well, but Mobile Suit Gundam Wing was one of my favorites. So much so that I endeavored to collect and finish models of the five lead characters' Gundams. It was a goal I had to put down, but then picked back up earlier this year when I found Michael's still sells the kits!
+    </p>
+  </li>
+  <li>
+    <p>
+      Cooking<br/>
+      Not my nerdiest hobby, but by far my most accessible one with two kids to feed, and one I love nerding out about! I'm always looking for recipes to try making for dinner, especially cultural dishes that my family and I haven't experienced before. It can be tricky with my kids being particularly picky eaters, but I enjoy trying new dishes and exposing them to new flavors and cultures through cuisine!
+    </p>
+  </li>
+  <li>
+    <p>
+      Tabletop roleplaying games<br/>
+      I picked up TTRPGs as a hobby more recently compared to others. Around the time everyone began isolating during the pandemic, I started watching [Critical Role](https://www.youtube.com/c/criticalrole) and listening to [The Adventure Zone](https://www.themcelroy.family/podcasts/theadventurezone/) to help with the stress at the time. One day, my friend asked if I'd like to participate in a game over Zoom. I'd played once or twice before, and with nowhere else to go, I was glad to have something social to do. The creativity and challenge of playing a character in another world immediately became something I looked forward to every week!
+    </p>
+  </li>
+  <li>
+    <p>
+      Reading<br/>
+      The reason I have yet to sign up for a Goodreads or [Collective](https://collectivesocial.app/) account is because I don't need a reminder of all the books I have yet to finish. The stack is tall enough, thanks. I used to be able to finish books in weeks. Now, I'm glad to find the time for a chapter. It's something I want to improve on, when I find all the free time and spoons to do it. I'll get there.
+    </p>
+  </li>
+</ul>
+* 
