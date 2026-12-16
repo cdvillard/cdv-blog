@@ -1,9 +1,9 @@
 ---
-title: The hobbies backlog
+title: My hobbies backlog
 pubDate: 2026-12-16T06:16:36.416Z
-updatedDate: 2026-12-16T06:19:26.430Z
+updatedDate: 2026-12-16T06:20:10.335Z
 description: What I'd like to be doing when I'm not coding
-draft: true
+draft: false
 ---
 
 Today is Day 15 of Blogvent, where I'm posting once a day for the month of December!
