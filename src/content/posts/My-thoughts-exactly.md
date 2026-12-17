@@ -1,7 +1,7 @@
 ---
 title: My thoughts exactly
 pubDate: 2026-12-17T00:06:32.279Z
-updatedDate: 2026-12-17T04:12:32.547Z
+updatedDate: 2026-12-17T04:14:00.205Z
 description: What can I say? He has a way with stick figures.
 draft: true
 ---
@@ -34,7 +34,7 @@ Today's platforms understood these ideas at one time. The bill of goods they sol
 
 Then, somewhere along the way, they pivoted, siloing their users with aggregation and personalization in feeds, channels, and bubbles.
 
-![](/Screenshot-2026-12-16-at-6.57.41-PM.png)
+![A frame from an xkcd comic illustrating popular social media platforms consuming and outputting content as pipelines. Credit to xkcd and Randall Munroe.](/Screenshot-2026-12-16-at-6.57.41-PM.png)
 
 And then, they pivoted again.
 
