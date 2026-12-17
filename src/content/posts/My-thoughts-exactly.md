@@ -1,7 +1,7 @@
 ---
 title: My thoughts exactly
 pubDate: 2026-12-17T00:06:32.279Z
-updatedDate: 2026-12-17T04:14:00.205Z
+updatedDate: 2026-12-17T04:14:39.541Z
 description: What can I say? He has a way with stick figures.
 draft: true
 ---
@@ -38,7 +38,7 @@ Then, somewhere along the way, they pivoted, siloing their users with aggregatio
 
 And then, they pivoted again.
 
-![](/Screenshot-2026-12-16-at-6.58.12-PM.png)
+![An Internet user run into an LLM for the first time, and suddenly, many more. Credit to xkcd and Randall Munroe.](/Screenshot-2026-12-16-at-6.58.12-PM.png)
 
 The echo chambers of modern social platforms didn't *entirely* isolate people, but LLMs are a constant threat to exacerbating the problem. Yes, the Internet was originally invented to assist in research and industry, but it did so by being a *conduit for people doing the work*. Human connection has always been its core.
 
