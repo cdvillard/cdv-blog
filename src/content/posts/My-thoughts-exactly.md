@@ -1,9 +1,9 @@
 ---
 title: My thoughts exactly
 pubDate: 2026-12-17T00:06:32.279Z
-updatedDate: 2026-12-17T04:14:39.541Z
-description: What can I say? He has a way with stick figures.
-draft: true
+updatedDate: 2026-12-17T04:16:57.460Z
+description: 'Randall Munroe has a way with stick figures, and managed to say what''s been on my mind.'
+draft: false
 ---
 
 It's day 16 of Blogvent, where I'm posting once a day for the month of December.
@@ -26,7 +26,7 @@ Growing up, I got to experience an Internet before it was driven by commerce or 
 
 ![A user kicked out of a chat room discovers open-source software to rejoin the conversation. Credit to xkcd and Randall Munroe.](/Screenshot-2026-12-16-at-6.55.20-PM.png)
 
-Open-source software wasn't simply a brick used to build startups. I found IRC when trying to join a webcomic artist's chatroom. Little did I know it at the time, but the markup and styles I wrote to zhuzh up my friends' MySpace pages were the contributions of countless engineers' time and input.
+Open-source software wasn't simply a brick used to build startups. I found [IRC](https://ircv3.net/) when trying to join a webcomic artist's chatroom. Little did I know it at the time, but the markup and styles I wrote to zhuzh up my friends' MySpace pages were the contributions of countless engineers' time and input.
 
 We were allowed to navigate the cacophony of the early Web how we wanted. It took some learning and doing, but when we did it, many of us found connection and community, learned things they wouldn't otherwise, and experience new perspectives (for better or worse.)
 
