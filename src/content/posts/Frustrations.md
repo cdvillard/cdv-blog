@@ -1,7 +1,9 @@
 ---
 title: Frustrations
 pubDate: 2026-12-18T06:57:50.357Z
+updatedDate: 2026-12-18T06:58:17.309Z
 description: Things breaking is never fun.
+draft: true
 ---
 
 Day 17 of Blogvent. One post a mont through December. You know the drill, moving on.
