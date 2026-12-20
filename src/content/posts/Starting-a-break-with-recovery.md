@@ -1,9 +1,9 @@
 ---
 title: Starting a break with recovery
 pubDate: 2026-12-20T01:17:58.646Z
-updatedDate: 2026-12-20T03:45:16.740Z
+updatedDate: 2026-12-20T03:45:23.676Z
 description: Habits are great. Designing them is hard.
-draft: true
+draft: false
 ---
 
 It's day 19 of Blogvent, where I'm posting every day this December.
