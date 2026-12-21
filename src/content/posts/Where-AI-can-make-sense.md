@@ -1,9 +1,9 @@
 ---
 title: When and where AI can make sense
 pubDate: 2026-12-21T19:38:11.465Z
-updatedDate: 2026-12-21T19:50:26.903Z
+updatedDate: 2026-12-21T19:54:03.692Z
 description: Guess what? It doesn't involve huge feature overhauls!
-draft: true
+draft: false
 ---
 
 We're at day 21 of Blogvent, only a few more days away from one post every day for the month of December!
@@ -16,7 +16,7 @@ So it struck me as odd when, in the wee hours of the morning while sleepily chec
 
 Like, almost 1,000 of them. Within a span of minutes.
 
-Digging around, I found those requests were all coming from the same IP address, supposedly originating from Bulgaria, possibly from somewhere else. I say “supposedly” and “possibly” because I know just enough about networking and protocols to know they could have been sent through a VPN. 
+Digging around, I found those requests were all coming from the same IP address, supposedly originating from Bulgaria, possibly from somewhere else. I say “supposedly” and “possibly” because I know just enough about networking and protocols to know they could have been sent through a VPN.
 
 Also, I know not enough about all that to admit I mostly have no idea what I'm talking about. I'd like to get better, so I can understand and build with [atproto](https://charlesvillard.co/blog/my-excitement-and-hopes-for-atproto/), but I'm not quite there yet.
 
