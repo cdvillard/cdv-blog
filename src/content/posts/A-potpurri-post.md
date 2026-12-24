@@ -1,13 +1,14 @@
 ---
 title: A potpurri post
 pubDate: 2026-12-24T07:20:22.793Z
+updatedDate: 2026-12-24T07:22:51.296Z
 description: Catching up on the callbacks this month
 draft: false
 ---
 
 It's day 23 of Blogvent, where I'm throwing up one post every day this December.
 
-I used to watch [Jeopardy!](https://www.jeopardy.com/) almost religiously. Whenever we were having dinner at home, younger or older me would make sure we got it on. I even had a digital Jeopardy! handheld game as a kid, that I'd play with on some long car rides. One of my favorite categories was “Potpurri," which wasn't really a category at all, funny enough, but a grab-bag of miscellaneous answers from different themes.
+I used to watch [Jeopardy!](https://www.jeopardy.com/) almost religiously. Whenever we were having dinner at home, younger or older me would make sure we have it on the TV. I even had a digital Jeopardy! handheld game as a kid, that I'd play with on some long car rides. One of my favorite categories was “Potpurri," which wasn't really a category at all, funny enough, but a grab-bag of miscellaneous answers from different themes.
 
 In that same spirit, I thought I'd follow up on a lot of the to-dos I'd given myself so far this Blogvent, so consider this a Potpurri post, if you will!
 
